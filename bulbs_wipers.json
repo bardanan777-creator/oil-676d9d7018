@@ -142365,6 +142365,278 @@
 ],
 "year_from": 2015,
 "year_to": 2023
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 530,
+"front_wipers_passenger_mm": 530,
+"notes": "BW-106: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: VW Beetle (5C1/5C7) 2014-2018. Bosch 2023: \"VW Beetle [5C1,5C2] 04.11→\" ו-\"Beetle Cabriolet 01.13→\" – A798S ‏530/530. OXIMO 2026: \"Beetle (5C1) | hatchback | 04.2011-07.2019 | 525 | 525\" ו-\"Beetle (5C7) | cabriolet | 12.2012-07.2019 | 525 | 525\". HEYNER: \"VW BEETLE 5C1 von 04.2011 - 07.2019\" ו-\"BEETLE Cabriolet 5C7\" – Länge 530 / Länge 2 530 mm. Valeo 2024-25 עמ׳ 157: \"BEETLE 12/11-08/19\" 550/550. carwiper.co.il פולקסווגן Beetle ‏2013-2025: 22\"/22\" (550/550). נהג ונוסע 530 לפי Bosch + OXIMO (525, בטווח 10 מ\"מ) + HEYNER (3 קטלוגים) מול Valeo + carwiper ‏550 (2) – לפי הרוב. אין מגב אחורי. רק קודי 5C לפי degem_nm. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + HEYNER + Valeo 2024-25 + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"26",
+"48",
+"49",
+"52",
+"53",
+"74",
+"75",
+"83",
+"84",
+"88",
+"89",
+"92",
+"94",
+"95"
+],
+"kinuy_re": "^BEETLE$",
+"tozeret_cd": [
+715
+],
+"year_from": 2014,
+"year_to": 2018
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 530,
+"front_wipers_passenger_mm": 530,
+"notes": "BW-106: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: VW New Beetle (9C1/1C1/1Y7) 2004-2007. OXIMO 2026: \"New Beetle (9C1, 1C1) | hatchback | 01.1998-09.2010 | 525 | 525\" ו-\"New Beetle (1Y7) | cabriolet | 01.2003-09.2010 | 525 | 525\". HEYNER: \"VW NEW BEETLE 9C1, 1C1 von 01.1998 - 09.2010\" ו-\"NEW BEETLE Cabriolet 1Y7\" – 530/530. carwiper.co.il פולקסווגן Beetle ‏2003-2010: 21\"/21\" (530/530). כל המקורות שמפרטים מידות מסכימים (Bosch 2023 ו-Valeo מפרטים את הדגם בלי מידות). אין מגב אחורי. רק קודי 1C1/1Y7 לפי degem_nm. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: OXIMO 2026 + HEYNER + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"10",
+"11",
+"21",
+"41",
+"51",
+"211",
+"222"
+],
+"kinuy_re": "^NEW BEETLE$",
+"tozeret_cd": [
+715
+],
+"year_from": 2004,
+"year_to": 2007
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 650,
+"front_wipers_passenger_mm": 550,
+"notes": "BW-106: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Ford Transit Mk7 (V347/V348) van/chassis 2007-2013 – front. Bosch 2023: \"FORD Transit [06,12] 04.06-12.13\" AR655S ‏650/550. HEYNER: \"FORD TRANSIT Kasten / Bus / Pritsche FD_, FB_, FS_, FZ_, FC_, FA_, FM_, FN_, FF_ von 04.2006 - 12.2013\" – 650/560. carwiper.co.il פורד Transit ‏2007-2012: 26\"/22\" (650/550). OXIMO 2026 עמ׳ 46: \"Transit (06, 12) | van | 04.2006-08.2009 | 700 | 600\" ו-\"09.2009-12.2013 | 650 | 550\". Valeo 2024-25 עמ׳ 75: \"TRANSIT 11/00-08/09\" 650/600. נהג 650 לפי Bosch + HEYNER + carwiper + Valeo (+ OXIMO מ-09.2009); OXIMO 700 לשנים 2006-08.2009 – מיעוט. נוסע 550 לפי Bosch + HEYNER (560, בטווח 10 מ\"מ) + carwiper (+ OXIMO מ-09.2009); OXIMO/Valeo 600 לשנים עד 08.2009 – מיעוט. מ-2010 כל הקטלוגים מסכימים 650/550. אחורי לא מולא (ואן – תלוי בדלתות). רק קודי Mk7 ‏F??6 לפי degem_nm; 2005-2006 (מעבר Mk6/Mk7) ו-2014 (מעבר ל-Mk8) לא נכללו. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25 + HEYNER + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"2",
+"6",
+"7",
+"10",
+"11",
+"15",
+"17",
+"18",
+"19",
+"23",
+"24",
+"25",
+"30",
+"31",
+"34",
+"36",
+"37"
+],
+"kinuy_re": "^TRANSIT +3[0-9]{2} ?[A-Z]*( SH)?$",
+"tozeret_cd": [
+776,
+729
+],
+"year_from": 2007,
+"year_to": 2013
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 650,
+"front_wipers_passenger_mm": 400,
+"notes": "BW-106: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Peugeot Partner II (B9) 2012-2015 – front. Bosch 2023: \"PEUGEOT Partner [B9] 05.08-12.18\" A414S ‏650/400, אחורי H353 350. HEYNER: \"PEUGEOT PARTNER 5_, G_ von 05.2008 - 02.2018\" ו-\"PARTNER TEPEE 07.2012 - 08.2018\" – 650/400. carwiper.co.il פיג׳ו Partner ‏2009-2016: 26\"/16\"/14\" (650/400/350). OXIMO 2026: \"Partner (B9) | mpv | 04.2008-06.2018 | 650 | 375\". נהג 650 – כל הקטלוגים; נוסע 400 לפי Bosch + HEYNER + carwiper (OXIMO 375 – מיעוט). אחורי לא מולא (תלוי בדלת אחורית/דלתות כנף). רק קודי B9 ‏7?9 לפי degem_nm. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + HEYNER + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"1",
+"3",
+"5"
+],
+"kinuy_re": "^PARTNER$",
+"tozeret_cd": [
+743
+],
+"year_from": 2012,
+"year_to": 2015
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 650,
+"front_wipers_passenger_mm": 530,
+"notes": "BW-106: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Audi A7/S7/RS7 Sportback (4G) 2011-2019. Bosch 2023: \"AUDI A7 Sportback [4GA] 07.10-05.18\" A638S ‏650/530. OXIMO 2026: \"A7 (4GA) | liftback | 10.2010-05.2018 | 650 | 525\". Valeo 2024-25 עמ׳ 45: \"A7 / S7 / RS7 SPORTBACK 11/10-02/18\" – ערכת VF ‏640/520 (להבי HU ‏600/530). HEYNER: \"AUDI A7 Sportback 4GA, 4GF von 10.2010 - 05.2018\" – 600/500. carwiper.co.il אודי A7/S7/RS7 ‏2010-2018: 26\"/21\" (650/530); דף A7 נוסף: 24\"/20\" (600/500). נהג 650 לפי Bosch + OXIMO + Valeo (ערכת VF ‏640, בטווח 10 מ\"מ) מול HEYNER ‏600 (carwiper – שני דפים סותרים, לא נספר); נוסע 530 לפי Bosch + OXIMO (525) + Valeo (520/530) מול HEYNER ‏500. אין מגב אחורי. רק קודי 4GA/4GF לפי degem_nm (לא 4KA). רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25 + HEYNER + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"34",
+"35",
+"36",
+"37",
+"108",
+"133",
+"134",
+"149",
+"157",
+"176",
+"186",
+"187",
+"264",
+"358",
+"359",
+"363",
+"365",
+"398",
+"447",
+"473",
+"474",
+"475",
+"476",
+"477",
+"498",
+"504",
+"515",
+"522",
+"527",
+"567",
+"574",
+"576",
+"577",
+"579",
+"603",
+"615",
+"617",
+"619",
+"703",
+"706",
+"712",
+"738",
+"742",
+"752",
+"755",
+"773",
+"806",
+"808",
+"813",
+"848",
+"3571"
+],
+"kinuy_re": "^(A7|S7|RS7)$",
+"tozeret_cd": [
+19
+],
+"year_from": 2011,
+"year_to": 2019
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": "",
+"front_wipers_passenger_mm": 475,
+"notes": "BW-106: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: SsangYong Actyon Sports I/II pick-up 2008-2018 – passenger only. Bosch 2023: \"SSANGYONG Actyon Sports 03.07→\" AR533S ‏530/475. OXIMO 2026: \"Actyon (Sports) | pick-up | 03.2007-\" ו-\"Actyon (Sports II) | pick-up | 01.2012-\" – 525/475. Valeo 2024-25 עמ׳ 142: \"ACTYON / PICK UP SPORT 12/06-09/18\" – HU ‏550/480. HEYNER: \"SSANGYONG ACTYON SPORTS I QJ 04.2007 - 12.2011\" ו-\"ACTYON SPORTS II 10.2012 - 05.2018\" – 560/480. רק נוסע 475 – כל ארבעת הקטלוגים בטווח 10 מ\"מ (475/475/480/480). נהג לא מולא – שוויון 2 מול 2 (Bosch/OXIMO ‏530/525 מול Valeo/HEYNER ‏550/560). טנדר – אין מגב אחורי. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25 + HEYNER",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"1",
+"3",
+"4",
+"5",
+"6",
+"8",
+"15"
+],
+"kinuy_re": "^ACTYON (SPORTS?|TRUCK)$",
+"tozeret_cd": [
+712
+],
+"year_from": 2008,
+"year_to": 2018
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": "",
+"front_wipers_passenger_mm": 500,
+"notes": "BW-106: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Toyota Sienna III (XL30, GSL30/GSL35) 2014-2020 – passenger only. OXIMO 2026: \"Sienna (_L3_) | mpv | 01.2010-08.2020 | 700 | 500\". Valeo 2024-25 עמ׳ 154: \"SIENNA 01/14→\" – HU ‏700/500. HEYNER: \"TOYOTA SIENNA _L3_ von 01.2010 - 10.2020\" – 650/500. רק נוסע 500 – כל הקטלוגים מסכימים (וזהה לשורות סיינה 2021 הקיימות). נהג לא מולא: לפי הרוב 700 (OXIMO + Valeo מול HEYNER ‏650), אבל שורות סיינה 2021 הקיימות עם קוד GSL30L (אותו דור) מציגות 650 – שאלה לבר. רק קודי GSL3x לפי degem_nm. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: OXIMO 2026 + Valeo 2024-25 + HEYNER",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"1",
+"4",
+"5",
+"9",
+"23",
+"24",
+"28",
+"29",
+"30",
+"31",
+"32",
+"33",
+"37",
+"38",
+"39",
+"40",
+"43",
+"58",
+"60",
+"76",
+"77",
+"78",
+"79",
+"80",
+"81",
+"82",
+"84",
+"87",
+"90",
+"93",
+"98",
+"100",
+"110",
+"114",
+"125",
+"126",
+"131",
+"134",
+"149"
+],
+"kinuy_re": "^SIENNA( LE| XLE| L| AWD)?$",
+"tozeret_cd": [
+488
+],
+"year_from": 2014,
+"year_to": 2020
 }
 ]
 }
