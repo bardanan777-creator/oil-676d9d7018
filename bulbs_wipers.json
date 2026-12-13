@@ -142637,6 +142637,139 @@
 ],
 "year_from": 2014,
 "year_to": 2020
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 650,
+"front_wipers_passenger_mm": 400,
+"notes": "BW-107: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: SEAT Ibiza V (KJ1) 2017. Bosch 2023: \"SEAT Ibiza [KJ1] 01.17→\" ‏650/400, אחורי 330. OXIMO 2026 עמ׳ 77: \"Ibiza (V KJ1) | liftback | 07.2017- | 650 | 400\", אחורי 330. HEYNER: \"SEAT IBIZA V KJ1, KJG von 01.2017 - 12.2020\" – Länge 650 / Länge 2 400 mm. carwiper.co.il סיאט Ibiza האצ׳בק ‏2012-2018: 24\"/16\"/15\" (600/400/380) – טווח השנים מכסה את הדור הקודם 6J. נהג 650 לפי Bosch + OXIMO + HEYNER מול carwiper ‏600 (מידות 6J); נוסע 400 – כל הקטלוגים; אחורי 330 לפי Bosch + OXIMO מול carwiper ‏380 – לפי הרוב. זהה לשורות איביזה KJ ‏2017-2021 הקיימות (650/400). רק קודי KJ1 לפי degem_nm (לא 6J). רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": 330,
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + HEYNER + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"289",
+"292",
+"293",
+"297"
+],
+"kinuy_re": "^IBIZA$",
+"tozeret_cd": [
+778
+],
+"year_from": 2017,
+"year_to": 2017
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 650,
+"front_wipers_passenger_mm": 450,
+"notes": "BW-107: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Kia Optima IV (JF) sedan 2016. Bosch 2023: \"KIA Optima [JF] 07.16→\" ‏650/450. OXIMO 2026 עמ׳ 55: \"Optima (JF) | sedan | 09.2015-12.2019 | 650 | 450\". Valeo 2024-25 עמ׳ 88: \"OPTIMA 02/16→\" ‏650/450. HEYNER: \"KIA OPTIMA JF\" – 650/450. carwiper.co.il קיה Optima סדאן ‏2012-2016: 24\"/18\" (600/450), ‏2017-2025: 26\"/18\" (650/450). נהג 650 לפי Bosch + OXIMO + Valeo + HEYNER מול carwiper ‏600 (טווח 2012-2016 = דור TF); נוסע 450 – כל הקטלוגים. זהה לשורות אופטימה 2017-2018 הקיימות עם אותו degem_nm (GU415G). סדאן – אין מגב אחורי. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25 + HEYNER + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"264",
+"270",
+"273",
+"299",
+"303",
+"339",
+"340"
+],
+"kinuy_re": "^OPTIMA$",
+"tozeret_cd": [
+885
+],
+"year_from": 2016,
+"year_to": 2016
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 530,
+"front_wipers_passenger_mm": 500,
+"notes": "BW-107: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Honda CR-V II (RD) 2002. Bosch 2023: \"HONDA CR-V 07.02-09.06\" ‏530/500, אחורי 280. OXIMO 2026 עמ׳ 50: \"CR-V (II RD) | suv | 07.2002-12.2004 | 525 | 500\", אחורי 275. Valeo 2024-25 עמ׳ 78: \"CR-V 04/02-12/06\" ‏530/500. HEYNER: \"HONDA CR-V II RD_\" – 530/500. carwiper.co.il הונדה CR-V ‏2003-2006: 21\"/20\"/11\" (530/500/280). כל הקטלוגים לדור II מסכימים (OXIMO ‏525/275 – בטווח 10 מ\"מ). קוד הדגם ברישוי RD88 זהה לשורות CR-V ‏2003-2006 הקיימות (530/500) – כלומר דור II ולא דור I. רק degem_nm RD8*. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": 280,
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25 + HEYNER + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"311",
+"411",
+"511",
+"611"
+],
+"kinuy_re": "^CR-V$",
+"tozeret_cd": [
+346
+],
+"year_from": 2002,
+"year_to": 2002
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 475,
+"front_wipers_passenger_mm": 475,
+"notes": "BW-107: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Suzuki Grand Vitara XL-7 (TX92) 2004-2006. OXIMO 2026 עמ׳ 81: \"XL7 | suv | 01.1998-08.2006 | 475 | 475\". Valeo 2024-25 עמ׳ 147: \"GRAND VITARA 1 XL7 04/98-12/05\" ‏480/480. carwiper.co.il סוזוקי Grand Vitara ‏1998-2025: 19\"/19\" (480/480). כל הקטלוגים מסכימים בטווח 10 מ\"מ. קוד הדגם ברישוי HTX92V (XL-7 דור 1) זהה לשורות GRAND VITARA ‏2002-2003 הקיימות (475/475). אחורי לא מולא (אין מידה ל-XL-7 בקטלוגים). רק degem_nm HTX92*. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: OXIMO 2026 + Valeo 2024-25 + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"140"
+],
+"kinuy_re": "^LX-GRAND VITARA$",
+"tozeret_cd": [
+683
+],
+"year_from": 2004,
+"year_to": 2006
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 550,
+"front_wipers_passenger_mm": 480,
+"notes": "BW-107: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Isuzu D-Max II (TFS86) \"PICK- UP\" 2014-2016. Bosch 2023: \"D-MAX 05.02-10.19\" ‏550/475. OXIMO 2026 עמ׳ 53: \"D-MAX II (TFR, TFS) | pick-up | 06.2012- | 550 | 475\". carwiper.co.il איסוזו D-Max ‏2007-2023: 22\"/19\" (550/480). כל הקטלוגים מסכימים בטווח 10 מ\"מ; נוסע 480 כמו שורות ה-PICK - UP / D-MAX הקיימות עם אותו degem_nm TFS86 (550/480). כינוי ברישוי עם רווח חריג (\"PICK- UP\"). טנדר – אין מגב אחורי. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"90"
+],
+"kinuy_re": "^PICK- UP$",
+"tozeret_cd": [
+973
+],
+"year_from": 2014,
+"year_to": 2016
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 600,
+"front_wipers_passenger_mm": 350,
+"notes": "BW-107: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Abarth 500 (312) 2025. Bosch 2023: \"ABARTH 500 [312..] 08.08→\" ‏600/340. OXIMO 2026 עמ׳ 42: פיאט \"500 | hatchback | 10.2007- | 600 | 350\". Valeo 2024-25 עמ׳ 40: \"ABARTH 595 03/12→\" ‏600/350. כל הקטלוגים מסכימים בטווח 10 מ\"מ; נוסע 350 כמו שורות ABARTH 500 ‏2017-2021 הקיימות (600/350). אחורי לא מולא (500 / 500C – לא ידוע). רק degem_nm 312*. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"290",
+"291"
+],
+"kinuy_re": "^ABARTH 500$",
+"tozeret_cd": [
+798
+],
+"year_from": 2025,
+"year_to": 2025
 }
 ]
 }
