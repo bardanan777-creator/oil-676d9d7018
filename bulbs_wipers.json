@@ -142770,6 +142770,359 @@
 ],
 "year_from": 2025,
 "year_to": 2025
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": "",
+"front_wipers_passenger_mm": 575,
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Honda Civic VIII sedan (FD16) 2006-2007. Bosch 2023: \"Civic Sedan [FD] 09.05-09.06 / 09.06-12.07\" A392S ‏700/575. HEYNER: \"HONDA CIVIC VIII Stufenheck FD, FA von 09.2005 - 02.2012\" ‏700/580. OXIMO 2026 עמ׳ 49: \"Civic (VIII, FD, FA) | sedan | 01.2006-12.2011 | 650 | 575\". carwiper.co.il הונדה Civic סדאן ‏2006-2007: 26\"/22\" (650/550). צד נוסע 575 לפי רוב הקטלוגים (Bosch 575 + OXIMO 575 + HEYNER 580 בטווח 5 מ\"מ מול carwiper 550); צד נהג לא מולא (שוויון 2 מול 2: 700 מול 650). סדאן – אין מגב אחורי. רק degem_nm FD16. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + HEYNER + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"61",
+"62",
+"71",
+"72",
+"81",
+"82",
+"891"
+],
+"kinuy_re": "^CIVIC$",
+"tozeret_cd": [
+312
+],
+"year_from": 2006,
+"year_to": 2007
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 650,
+"front_wipers_passenger_mm": "",
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Subaru Legacy VI / B4 (BN9) 2016. Bosch 2023: \"SUBARU Legacy [B14] 06.09→\" AR813S ‏650/450. HEYNER: \"SUBARU LEGACY VI BN von 01.2015 - 12.2026\" ‏650/400. carwiper.co.il סובארו Legacy ‏2015-2019: 26\"/19\" (650/480). צד נהג 650 תואם בכל הקטלוגים (וזהה לשורות B4 BN9 ‏2014-2016 הקיימות); צד נוסע לא מולא (פיצול בין 450/400/480). סדאן – אין מגב אחורי. רק degem_nm BN9*. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + HEYNER + carwiper.co.il",
+"source_url": "https://media.motoral.ee/catalog/phpuat16y_bosch-sulkaluettelo-2023.pdf"
+},
+"degem_cd": [
+"69",
+"119",
+"124",
+"127",
+"188",
+"197",
+"198",
+"215",
+"227",
+"238",
+"239",
+"254"
+],
+"kinuy_re": "^B4$",
+"tozeret_cd": [
+650
+],
+"year_from": 2016,
+"year_to": 2016
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 650,
+"front_wipers_passenger_mm": "",
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Honda Civic VIII sedan (FD76) 2012. Bosch 2023: \"Civic Sedan [FD] 12.07-12.11\" AR991S ‏650/575. OXIMO 2026 עמ׳ 49: \"Civic (VIII, FD, FA) | sedan | 01.2006-12.2011 | 650 | 575\". Valeo 2024-25 עמ׳ 78: \"CIVIC 8 03/08→\" ‏650/550. carwiper.co.il הונדה Civic סדאן ‏2008-2011: 26\"/22\" (650/550). HEYNER: ‏700/580. צד נהג 650 לפי רוב הקטלוגים (4 מול 1) וזהה לשורות FD76 ‏2008-2011 הקיימות (650/550); צד נוסע לא מולא (הרוב 575 מתנגש עם שורות 2008-2011 הקיימות 550). סדאן – אין מגב אחורי. רק degem_nm FD76. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25 + HEYNER + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"121",
+"141"
+],
+"kinuy_re": "^CIVIC$",
+"tozeret_cd": [
+155
+],
+"year_from": 2012,
+"year_to": 2012
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": "",
+"front_wipers_passenger_mm": 575,
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Honda Civic Hybrid VIII (FD36) 2006-2007. Bosch 2023: \"Civic Hybrid [FD] 01.06-12.07\" A392S ‏700/575 ו-\"Civic Hybrid [FA] 01.06-08.11\" AR991S ‏650/575. OXIMO 2026 עמ׳ 49: \"Civic (VIII, FD, FA) | sedan | 01.2006-12.2011 | 650 | 575\". HEYNER: \"HONDA CIVIC VIII Stufenheck FD, FA\" ‏700/580. carwiper.co.il הונדה Civic Hybrid ‏2006-2007: 28\"/28\" (700/700). צד נוסע 575 לפי רוב הקטלוגים (Bosch 575 + OXIMO 575 + HEYNER 580 מול carwiper 700); צד נהג לא מולא (Bosch מפצל בין FD 700 ל-FA 650). סדאן – אין מגב אחורי. רק degem_nm FD36. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + HEYNER + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"651"
+],
+"kinuy_re": "^CIVIC HYBRID$",
+"tozeret_cd": [
+312
+],
+"year_from": 2006,
+"year_to": 2007
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 650,
+"front_wipers_passenger_mm": "",
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Honda Civic Hybrid VIII (FD36) 2011. Bosch 2023: \"Civic Hybrid [FA] 01.06-08.11\" AR991S ‏650/575. OXIMO 2026 עמ׳ 49: \"Civic (VIII, FD, FA) | sedan | 01.2006-12.2011 | 650 | 575\". Valeo 2024-25 עמ׳ 78: \"CIVIC 8 HYBRID 4c 03/08→\" ‏650/550. HEYNER: ‏700/580. צד נהג 650 לפי רוב הקטלוגים (3 מול 1) וזהה לשורות FD36 ‏2008-2010 הקיימות (650/550); צד נוסע לא מולא (הרוב 575 מתנגש עם שורות 2008-2010 הקיימות 550). סדאן – אין מגב אחורי. רק degem_nm FD36. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25 + HEYNER",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"651"
+],
+"kinuy_re": "^CIVIC HYBRID$",
+"tozeret_cd": [
+312
+],
+"year_from": 2011,
+"year_to": 2011
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 450,
+"front_wipers_passenger_mm": 400,
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Suzuki Jimny III (FJ) 2018. Bosch 2023: \"SUZUKI Jimny [FJ] 10.98→\" ‏450/400, אחורי H282 = 280. Valeo 2024-25 עמ׳ 146: \"JIMNY 10/98-10/18\" ‏450/400. HEYNER: \"SUZUKI JIMNY Geländewagen geschlossen SN von 09.1998 - 10.2018\" ‏450/400. carwiper.co.il סוזוקי Jimny ‏2015-2017 (דור FJ): 18\"/16\"/11\" (450/400/280). OXIMO 2026 עמ׳ 81: \"Jimny (FJ) | 09.1998- | 475 | 450\", אחורי 275. קדמיים 450/400 לפי רוב הקטלוגים (4 מול 1, OXIMO במיעוט) וזהה לשורות FJB43V ‏2018 הקיימות; אחורי 280 (Bosch 280 + carwiper 280 + OXIMO 275 בטווח 5 מ\"מ). רק degem_nm FJB43V (דור FJ, לא JB74). רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": 280,
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25 + HEYNER + carwiper.co.il",
+"source_url": "https://media.motoral.ee/catalog/phpuat16y_bosch-sulkaluettelo-2023.pdf"
+},
+"degem_cd": [
+"23",
+"24"
+],
+"kinuy_re": "^JIMNY$",
+"tozeret_cd": [
+683
+],
+"year_from": 2018,
+"year_to": 2018
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 650,
+"front_wipers_passenger_mm": "",
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Alfa Romeo MiTo (955) kinuy typo \"MIT0\" 2009-2013. Bosch 2023: \"Mito [955] 05.08-12.18\" AM466S ‏650/380, אחורי H301 = 300. HEYNER: \"ALFA ROMEO MITO 955_ von 09.2008 - 10.2018\" ‏650/380. OXIMO 2026 עמ׳ 25: \"Mito (955) | hatchback | 05.2008-12.2018 | 625 | 400\", אחורי 300. Valeo 2024-25 עמ׳ 42: \"MITO 09/08-12/18\" ‏600/400, אחורי 300. נהג 650 לפי רוב (Bosch + HEYNER מול OXIMO 625 ו-Valeo 600); נוסע לא מולא (שוויון 2 מול 2: 380 מול 400); אחורי 300 תואם בכל הקטלוגים (Bosch + OXIMO + Valeo). כינוי ברישוי עם הספרה 0 במקום O (\"MIT0\" / \"ALFA MIT0\"). רק degem_nm 955*. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": 300,
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25 + HEYNER",
+"source_url": "https://media.motoral.ee/catalog/phpuat16y_bosch-sulkaluettelo-2023.pdf"
+},
+"degem_cd": [
+"350",
+"450",
+"650"
+],
+"kinuy_re": "^(ALFA )?MIT0$",
+"tozeret_cd": [
+74
+],
+"year_from": 2009,
+"year_to": 2013
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 530,
+"front_wipers_passenger_mm": 450,
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Honda Civic VII sedan (ES76) 2006. Bosch 2023: \"Civic Sedan [ES] 02.01-01.06\" AR531S ‏530/450. HEYNER: \"HONDA CIVIC VII Stufenheck ES\" ‏530/450. OXIMO 2026 עמ׳ 49: \"Civic (VII, ES) | sedan | 02.2001-09.2005 | 600 | 375\" (במיעוט). זהה לרשומת BW-103 עבור Civic VII ES ‏(530/450); תוצרת 155 בנפרד מונעת חפיפת קודי דגם עם FD16 בתוצרת 312. סדאן – אין מגב אחורי. רק degem_nm ES76. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + HEYNER",
+"source_url": "https://media.motoral.ee/catalog/phpuat16y_bosch-sulkaluettelo-2023.pdf"
+},
+"degem_cd": [
+"61",
+"71"
+],
+"kinuy_re": "^CIVIC$",
+"tozeret_cd": [
+155
+],
+"year_from": 2006,
+"year_to": 2006
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 750,
+"front_wipers_passenger_mm": 650,
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Ford Galaxy II (WA6) 2015. Bosch 2023: \"Galaxy 12.08-12.14\" A120S ‏750/650, אחורי H351 = 350. Valeo 2024-25 עמ׳ 73: \"GALAXY 01/09-11/15\" VF480 ‏750/650, אחורי 350. OXIMO 2026 עמ׳ 45: \"Galaxy (Mk III) | mpv | 10.2008-06.2014 | 750 | 650\", אחורי 330. carwiper.co.il פורד Galaxy ‏2012-2015: 26\"/30\"/13\" (650/750/330). קדמיים 750/650 תואמים בכל הקטלוגים וזהה לשורות WA6 ‏2008-2014 הקיימות; אחורי לא מולא (שוויון 2 מול 2: 350 מול 330). רק degem_nm WA6* (דור קודם, לא Galaxy III 2015+). רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25 + carwiper.co.il",
+"source_url": "https://media.motoral.ee/catalog/phpuat16y_bosch-sulkaluettelo-2023.pdf"
+},
+"degem_cd": [
+"22",
+"33"
+],
+"kinuy_re": "^GALAXY$",
+"tozeret_cd": [
+731
+],
+"year_from": 2015,
+"year_to": 2015
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 650,
+"front_wipers_passenger_mm": 530,
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Audi A6 C7 (4G2) sedan 2011. Bosch 2023: \"AUDI A6 [4G2;C7] 11.10→\" A638S ‏650/530. OXIMO 2026 עמ׳ 26: \"A6 (C7, 4G2) | sedan | 11.2010-09.2018 | 650 | 525\". Valeo 2024-25 עמ׳ 45: \"A6 / S6 04/11-05/18\" VF491 ‏640/520. כל הקטלוגים מסכימים בטווח 10 מ\"מ וזהה לשורות A6 4G2 ‏2012-2014 הקיימות (650/530). סדאן – אין מגב אחורי. רק degem_nm 4G2* (דור C7, לא C6 4F2). רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25",
+"source_url": "https://media.motoral.ee/catalog/phpuat16y_bosch-sulkaluettelo-2023.pdf"
+},
+"degem_cd": [
+"9",
+"13",
+"14",
+"15",
+"26"
+],
+"kinuy_re": "^A6$",
+"tozeret_cd": [
+19
+],
+"year_from": 2011,
+"year_to": 2011
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 600,
+"front_wipers_passenger_mm": 350,
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Fiat 500e (332) 2021. Bosch 2023: \"FIAT 500e [332] 08.20→\" A299S ‏600/340. OXIMO 2026 עמ׳ 43: \"500E | hatchback | 10.2020- | 600 | 350\". carwiper.co.il פיאט 500 ‏2020-2025 (2123-500): 24\"/14\" (600/350). כל הקטלוגים מסכימים בטווח 10 מ\"מ וזהה לשורות FIAT500 FA11AEA ‏2022-2024 הקיימות (600/350). אחורי לא מולא (האצ׳בק/קבריולה). רק degem_nm FA11AEA*. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + carwiper.co.il",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"122",
+"123",
+"125"
+],
+"kinuy_re": "^FIAT500$",
+"tozeret_cd": [
+737
+],
+"year_from": 2021,
+"year_to": 2021
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 575,
+"front_wipers_passenger_mm": 530,
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: MINI Countryman (F60) 2024. Bosch 2023: \"Mini Countryman [F60] 09.16→\" A112S ‏575/530, אחורי A250H = 250. OXIMO 2026 עמ׳ 64: \"Countryman (F60) | suv | 09.2016- | 575 | 525\", אחורי 250. Valeo 2024-25 עמ׳ 108: \"(F60) 02/17→\" VF ‏580/530. carwiper.co.il מיני Countryman: 23\"/21\" (580/530), אחורי 10\" (250). כל הקטלוגים מסכימים בטווח 10 מ\"מ וזהה לשורות 21BS ‏2021-2023 הקיימות (575/530/250). רק degem_nm 21BS (דור F60, לא U25). רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": 250,
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25 + carwiper.co.il",
+"source_url": "https://media.motoral.ee/catalog/phpuat16y_bosch-sulkaluettelo-2023.pdf"
+},
+"degem_cd": [
+"179",
+"182"
+],
+"kinuy_re": "^COUNTRYMAN COOP$",
+"tozeret_cd": [
+695
+],
+"year_from": 2024,
+"year_to": 2024
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 600,
+"front_wipers_passenger_mm": 475,
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: BMW 4 Series Coupe (G22) 2021. Bosch 2023: \"Serie 4 Coupé [G22] 07.20→\" A605S ‏600/475. OXIMO 2026 עמ׳ 31: \"4 (G22, G82) | coupe | 07.2020- | 600 | 475\". Valeo 2024-25: \"(G22/G23) 10/20→\" VF370 ‏600/480. כל הקטלוגים מסכימים בטווח 10 מ\"מ וזהה לשורות 420I ‏2022-2026 הקיימות (600/475). קופה – אין מגב אחורי. רק degem_nm 11AP (דור G22, לא F32). רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25",
+"source_url": "https://www.oximo.pl/wp-content/uploads/2026/03/OXIMO_wiper_blades_catalog_2026_EN.pdf"
+},
+"degem_cd": [
+"1360",
+"1466",
+"1522"
+],
+"kinuy_re": "^420I$",
+"tozeret_cd": [
+143
+],
+"year_from": 2021,
+"year_to": 2021
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 550,
+"front_wipers_passenger_mm": 475,
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Dacia Duster II (HM / HJD40) 2025. Bosch 2023: \"Duster [HM] 01.18→\" A173S ‏550/475, אחורי H840 = 290. Valeo 2024-25 עמ׳ 61: \"DUSTER 01/18→\" VF810 ‏550/475, אחורי 290. OXIMO 2026 עמ׳ 39: \"Duster (HM) | suv | 01.2018- | 550 | 475\", אחורי 280 (WR880290). כל הקטלוגים מסכימים בטווח 10 מ\"מ וזהה לשורות HJD40 ‏2018-2023 הקיימות (550/475/290). רק degem_nm HJD40 (דאסטר דור II, לא דאסטר III). רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": 290,
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026 + Valeo 2024-25",
+"source_url": "https://media.motoral.ee/catalog/phpuat16y_bosch-sulkaluettelo-2023.pdf"
+},
+"degem_cd": [
+"187"
+],
+"kinuy_re": "^DUSTER$",
+"tozeret_cd": [
+351
+],
+"year_from": 2025,
+"year_to": 2025
+},
+{
+"data": {
+"confidence": "low",
+"front_wipers_driver_mm": 700,
+"front_wipers_passenger_mm": 400,
+"notes": "BW-108: רמת ביטחון נמוכה: מקור רשת יחיד (החלטות בר 11.11.2026 ו-16.11.2026 למותגים סיניים, \"מה שיש ברשת\"); מקורות שונים ברשת לא תמיד מסכימים – מומלץ למדוד את המגב הקיים לפני רכישה. דגם: Voyah Dream (2024 FL) 2024. HEYNER \"Scheibenwischer-Set für VOYAH DREAM von 10.2024\": Länge 700 mm, Länge 2 400 mm. זהה לרשומת BW-65 עבור Voyah Dream 2025 עם אותו degem_nm H56Z (700/400). רק degem_nm H56Z. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": "",
+"source_title": "קטלוגי מגבים: HEYNER",
+"source_url": "https://heyner.com/scheibenwischer-set-hybrid-voyah-dream-789931/"
+},
+"degem_cd": [
+"4",
+"5"
+],
+"kinuy_re": "^DREAM$",
+"tozeret_cd": [
+1468
+],
+"year_from": 2024,
+"year_to": 2024
+},
+{
+"data": {
+"confidence": "medium-high",
+"front_wipers_driver_mm": 650,
+"front_wipers_passenger_mm": "",
+"notes": "BW-108: לפי רוב הקטלוגים (החלטת בר 16.11.2026: כשהקטלוגים לא מסכימים הולכים לפי הרוב; שוויון 2 מול 2 – השדה נשאר ריק). דגם: Fiat 500X (334) 2019. Bosch 2023: \"FIAT 500X [334,332] 11.14→\" A137S ‏650/360, אחורי H840 = 290. OXIMO 2026 עמ׳ 43: \"500X (334) | hatchback | 09.2014-12.2024 | 650 | 375\", אחורי 290. נהג 650 ואחורי 290 תואמים בשני הקטלוגים וזהה לרשומת BW-73 עבור 334AXC11 ‏2015-2018; צד נוסע לא מולא (360 מול 375). רק degem_nm 334AXC*. רק רכבים שלא היה להם מידע מגבים.",
+"rear_wiper_mm": 290,
+"source_title": "קטלוגי מגבים: Bosch 2023 + OXIMO 2026",
+"source_url": "https://media.motoral.ee/catalog/phpuat16y_bosch-sulkaluettelo-2023.pdf"
+},
+"degem_cd": [
+"109"
+],
+"kinuy_re": "^FIAT 500X$",
+"tozeret_cd": [
+737
+],
+"year_from": 2019,
+"year_to": 2019
 }
 ]
 }
